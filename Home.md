@@ -32,3 +32,12 @@ Comando para multiplicar numeros:
 1. resultado=x*y
 1. print(resultado)'
 
+Comando para responde se e ou nao maior de idade:
+`1. print("Qual a sua idade?")
+1. idade=input()
+1. x=int(idade)
+1. if x>=18:
+1.     print("Voce e maior de idade ")
+1. if x<18:
+1.     print("voce e menor de idade")`
+
