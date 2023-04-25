@@ -25,10 +25,10 @@ comando para somar numeros:
 
 
 Comando para multiplicar numeros:
-num1=input("digite um numero:")
-num2=input("digite outro numero:")
-x=int(num1)
-y=int(num2)
-resultado=x*y
-print(resultado)
+1. `num1=input("digite um numero:")
+1. num2=input("digite outro numero:")
+1. x=int(num1)
+1. y=int(num2)
+1. resultado=x*y
+1. print(resultado)'
 
