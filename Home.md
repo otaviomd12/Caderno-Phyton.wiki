@@ -15,15 +15,13 @@ str() (palavra ou frase) int() (inteiro) float() (real)
 
 # DIa 25/04
 
-comando para somar numeros:
-<br>
+comando para somar numeros:> 
 `num1=input("digite um numero:")
 num2=input("digite outro numero:")
 x=float(num1)
 y=float(num2)
 resultado=x+y
 print(resultado)`
-<br/>
 
 
 Comando para multiplicar numeros:
