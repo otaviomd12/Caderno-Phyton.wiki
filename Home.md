@@ -13,7 +13,7 @@ Para entrar no front de comando do Windows "CMD" na barra de pesquisa de apps
 Identação no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
 str() (palavra ou frase) int() (inteiro) float() (real)
 
-dia 25/04
+# DIa 25/04
 
 comando para somar numeros:
 num1=input("digite um numero:")
