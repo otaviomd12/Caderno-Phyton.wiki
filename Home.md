@@ -41,3 +41,4 @@ Comando para responde se e ou nao maior de idade:
 1. if x<18:
 1.     print("voce e menor de idade")`
 
+# Dia 26/04
