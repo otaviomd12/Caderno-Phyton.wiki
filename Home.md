@@ -52,7 +52,7 @@ R:Um software parta jogar e programar jogos novela visual
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R: Primeiro e preciso acessar o site oficial do renpy efetuar o dowload da pasta do jogo e em seguida descompactar a pasta zip e instalar o arquivo do jogo 
+R: : Acessamos o site oficial do renpy, realizamos o download, em seguida, descompactamos a pasta zip do jogo, e instalamos, , descompactada e mandamos a pasta game para um pasta vazia em seguida, entramos na pasta renpy.exe e passamos pelas configurações iniciais, clicamos em criar novo projeto e seguimos os passos que é pedido um dos passos é selecionar uma pasta ( no caso a que criamos e jogamos a pasta game dentro), abrimos a pasta criada no vs code estúdio, lá é possível fazer as mudanças e os acréscimos no game.
 
 3.3 - Qual o comando para criar um novo personagem?
 
