@@ -42,3 +42,23 @@ Comando para responde se e ou nao maior de idade:
 1.     print("voce e menor de idade")`
 
 # Dia 26/04
+
+3 - Game RENPY
+Questões:
+
+3.1 - O que é RENPY?
+
+R:Um software parta jogar e programar jogos novela visual
+
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R: Primeiro e preciso acessar o site oficial do renpy efetuar o dowload da pasta do jogo e em seguida descompactar a pasta zip e instalar o arquivo do jogo 
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R: usamos o comando "show" e o nome que esta intitulado sua imagem png salva. E para atribuir o nome usamos o comando "define" para definir uma nova caixa de fala e atribuimos uma letra "e" para indentificar o personagem e depois atribuimos "Character("Nome")"  para atribuir um nome ao personagem
+
+3.4 - Como exibir a fala do personagem?
+
+R: usamos a caracteristicas unica que atribuimos ao comando "define" no caso o "e"  abrimos aspas e escrevemos a fala em seguida fechamos aspas
+
