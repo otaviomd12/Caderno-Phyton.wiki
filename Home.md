@@ -62,3 +62,7 @@ R: usamos o comando "show" e o nome que esta intitulado sua imagem png salva. E 
 
 R: usamos a caracteristicas unica que atribuimos ao comando "define" no caso o "e"  abrimos aspas e escrevemos a fala em seguida fechamos aspas
 
+# 4 - Menu interativo RENPY
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:
