@@ -65,4 +65,28 @@ R: usamos a caracteristicas unica que atribuimos ao comando "define" no caso o "
 # 4 - Menu interativo RENPY
 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
 
-R:
+R:` s "Sure, but what's a \"visual novel?\""`
+
+`menu:`
+
+    `"It's a videogame.":`
+        `jump choco1`
+
+    `"It's an interactive book.":`
+        `jump choco2`
+
+`label choco1:`
+
+    `m "It's a kind of videogame you can play on your computer or a console."`
+
+    `jump marry`
+
+`label choco2:`
+
+    `m "It's like an interactive book that you can read on a computer or a console."`
+
+    `jump marry`
+
+`label marry:`
+
+    `"And so, we become a visual novel creating duo."`
