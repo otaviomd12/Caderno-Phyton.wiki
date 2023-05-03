@@ -90,3 +90,5 @@ R:` s "Sure, but what's a \"visual novel?\""`
 `label marry:`
 
     `"And so, we become a visual novel creating duo."`
+
+# Dia 03/05
