@@ -91,4 +91,10 @@ R:` s "Sure, but what's a \"visual novel?\""`
 
     `"And so, we become a visual novel creating duo."`
 
-# Dia 03/05
+# Dia 08/05
+Codigo Python: Seja bem Vindo
+`nome = input("Insira seu Nome:")
+print("Seja Bem Vindo : " + nome)`
+
+
+
