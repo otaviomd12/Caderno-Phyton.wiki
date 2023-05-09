@@ -110,7 +110,7 @@ print(c) `
 # DIA 09/06
 
 Comando para indentificar consoantes e vogais:
-`1. letrinha=input("Digite uma letra:\n")
+`* letrinha=input("Digite uma letra:\n")
 if letrinha=="a":
     print("Voce digitou uma vogal")
 elif letrinha=="e":
