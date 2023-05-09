@@ -97,7 +97,7 @@ Codigo Python: Seja bem Vindo
 print("Seja Bem Vindo : " + nome)`
 
 Codigo Fahrenheit em Celsius:
-<`1.f=input("Qual a temperatura em graus Fahrenheit? ")
+`1.f=input("Qual a temperatura em graus Fahrenheit? ")
 
 x=float(f)
 
@@ -105,6 +105,6 @@ print(x)
 
 c = 5 * ((x-32) / 9)
 
-print(c) `>
+print(c) `
 
 
