@@ -129,4 +129,5 @@ Codigo 2:
 1.     print("A letra ",letra,"E uma vogal")
 1. else:
 1.     print("A letra", letra,"E uma consoante")`
-R:
+R:https://github.com/otaviomd12/Caderno-Phyton
+
