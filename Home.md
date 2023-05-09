@@ -123,11 +123,9 @@ Comando para indentificar consoantes e vogais:
 1.     print("Voce digitou uma consoante")`
 
 Codigo 2:
-`1. letra=input("Digite uma letra: \n")
-1. vogais=["a","e","i","o","u"]
-1. if letra in vogais:
-1.     print("A letra ",letra,"E uma vogal")
-1. else:
-1.     print("A letra", letra,"E uma consoante")`
-
-
+`letra=input("Digite uma letra: \n")
+vogais=["a","e","i","o","u"]
+if letra in vogais:
+    print("A letra ",letra,"E uma vogal")
+else:
+    print("A letra", letra,"E uma consoante")`
