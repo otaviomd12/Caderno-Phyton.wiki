@@ -107,6 +107,8 @@ c = 5 * ((x-32) / 9)
 
 print(c) `
 
+# DIA 09/06
+
 Comando para indentificar consoantes e vogais:
 `1. letrinha=input("Digite uma letra:\n")
 if letrinha=="a":
